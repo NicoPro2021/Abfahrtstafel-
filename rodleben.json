@@ -1,7 +1,7 @@
 [
     {
         "zeit": "04:55",
-        "echte_zeit": "04:56",
+        "echte_zeit": "04:57",
         "linie": "RE {'name': 'RE13'}",
         "zug_nr": "RE 16142",
         "fahrt_nr": "16142",
@@ -10,9 +10,9 @@
         "ziel_geplant": "Unbekannt",
         "via": [],
         "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15001:8012777:2:02', 'name': '2'}",
+        "gleis": "{'ifopt': 'de:15001:8012777:1:01', 'name': '1'}",
         "gleis_geplant": "{'ifopt': 'de:15001:8012777:2:02', 'name': '2'}",
-        "gleiswechsel": false,
+        "gleiswechsel": true,
         "sektoren": "",
         "zug_modell": "",
         "formation": "",
@@ -22,14 +22,16 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-05&evaNumber=8012777&number=16142&time=2026-12-05T03:55:00.000Z",
-        "info": "+1",
-        "begruendung": "",
-        "meldungen": [],
+        "info": "+2",
+        "begruendung": "Heute von Gleis {'ifopt': 'de:15001:8012777:1:01', 'name': '1'} (statt Gleis {'ifopt': 'de:15001:8012777:2:02', 'name': '2'})",
+        "meldungen": [
+            "Heute von Gleis {'ifopt': 'de:15001:8012777:1:01', 'name': '1'} (statt Gleis {'ifopt': 'de:15001:8012777:2:02', 'name': '2'})"
+        ],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "04:38"
+        "update": "04:42"
     },
     {
         "zeit": "05:52",
@@ -61,7 +63,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "04:38"
+        "update": "04:42"
     },
     {
         "zeit": "06:08",
@@ -93,6 +95,6 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "04:38"
+        "update": "04:42"
     }
 ]
