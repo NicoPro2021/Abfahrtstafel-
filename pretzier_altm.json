@@ -1,55 +1,17 @@
 [
     {
-        "zeit": "21:43",
-        "echte_zeit": "21:51",
-        "linie": "RE 20",
-        "zug_nr": "RE 16955",
-        "fahrt_nr": "16955",
-        "kategorie": "RE",
-        "ziel": "Brunau-Packebusch",
-        "ziel_geplant": "Brunau-Packebusch",
-        "via": [
-            "Fleetmark"
-        ],
-        "entfallende_halte": [],
-        "gleis": "2",
-        "gleis_geplant": "2",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-05&evaNumber=8012673&number=16955&time=2026-12-05T20:43:00.000Z",
-        "info": "+8",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "21:44"
-    },
-    {
         "zeit": "22:14",
         "echte_zeit": "22:14",
-        "linie": "RE 20",
+        "linie": "RE {'name': 'RE20'}",
         "zug_nr": "RE 16954",
         "fahrt_nr": "16954",
         "kategorie": "RE",
-        "ziel": "Uelzen",
-        "ziel_geplant": "Uelzen",
-        "via": [
-            "Salzwedel",
-            "Schnega",
-            "Soltendieck",
-            "Wieren"
-        ],
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
         "entfallende_halte": [],
-        "gleis": "1",
-        "gleis_geplant": "1",
+        "gleis": "{'ifopt': 'de:15081:8012673:1:01', 'name': '1'}",
+        "gleis_geplant": "{'ifopt': 'de:15081:8012673:1:01', 'name': '1'}",
         "gleiswechsel": false,
         "sektoren": "",
         "zug_modell": "",
@@ -65,7 +27,8 @@
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
+        "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "21:44"
+        "update": "21:56"
     }
 ]
