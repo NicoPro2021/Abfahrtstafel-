@@ -1,69 +1,5 @@
 [
     {
-        "zeit": "06:36",
-        "echte_zeit": "06:38",
-        "linie": "ICE 1003",
-        "zug_nr": "ICE 1003",
-        "fahrt_nr": "1003",
-        "kategorie": "ICE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003200:2:53', 'name': '4'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003200:2:53', 'name': '4'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=ICE&date=2026-12-06&evaNumber=8011160&number=1003&time=2026-12-06T05:36:00.000Z",
-        "info": "+2",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
-    },
-    {
-        "zeit": "06:38",
-        "echte_zeit": "06:39",
-        "linie": "S {'name': 'S3'}",
-        "zug_nr": "S 3233",
-        "fahrt_nr": "3233",
-        "kategorie": "S",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003201:3:54', 'name': '15'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003201:3:54', 'name': '15'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "",
-        "info": "+1",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
-    },
-    {
         "zeit": "06:35",
         "echte_zeit": "06:41",
         "linie": "ICE 872",
@@ -92,10 +28,15 @@
             "Heute von Gleis {'ifopt': 'de:11000:900003200:3:54', 'name': '5'} (statt Gleis {'ifopt': 'de:11000:900003200:3:55', 'name': '6'})"
         ],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:41",
@@ -124,10 +65,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:43",
@@ -156,10 +102,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:46",
@@ -188,10 +139,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:22",
@@ -220,10 +176,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:47",
@@ -252,74 +213,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
-    },
-    {
-        "zeit": "06:37",
-        "echte_zeit": "06:47",
-        "linie": "RE {'name': 'FEX'}",
-        "zug_nr": "RE 21827",
-        "fahrt_nr": "21827",
-        "kategorie": "RE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003200:1:50', 'name': '1'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003200:1:50', 'name': '1'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-06&evaNumber=8011160&number=21827&time=2026-12-06T05:37:00.000Z",
-        "info": "+10",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
-    },
-    {
-        "zeit": "06:48",
-        "echte_zeit": "06:48",
-        "linie": "OE {'name': 'RB10'}",
-        "zug_nr": "OE 62052",
-        "fahrt_nr": "62052",
-        "kategorie": "OE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003200:4:56', 'name': '7'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003200:4:56', 'name': '7'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-06&evaNumber=8011160&number=62052&time=2026-12-06T05:48:00.000Z",
-        "info": "pünktlich",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:39",
@@ -350,10 +252,15 @@
             "Heute von Gleis {'ifopt': 'de:11000:900003200:3:55', 'name': '6'} (statt Gleis {'ifopt': 'de:11000:900003200:4:56', 'name': '7'})"
         ],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:39",
@@ -384,10 +291,54 @@
             "Heute von Gleis {'ifopt': 'de:11000:900003200:3:55', 'name': '6'} (statt Gleis {'ifopt': 'de:11000:900003200:4:56', 'name': '7'})"
         ],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
+    },
+    {
+        "zeit": "06:48",
+        "echte_zeit": "06:51",
+        "linie": "OE {'name': 'RB10'}",
+        "zug_nr": "OE 62052",
+        "fahrt_nr": "62052",
+        "kategorie": "OE",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003200:3:55', 'name': '6'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003200:4:56', 'name': '7'}",
+        "gleiswechsel": true,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-06&evaNumber=8011160&number=62052&time=2026-12-06T05:48:00.000Z",
+        "info": "+3",
+        "begruendung": "Heute von Gleis {'ifopt': 'de:11000:900003200:3:55', 'name': '6'} (statt Gleis {'ifopt': 'de:11000:900003200:4:56', 'name': '7'})",
+        "meldungen": [
+            "Heute von Gleis {'ifopt': 'de:11000:900003200:3:55', 'name': '6'} (statt Gleis {'ifopt': 'de:11000:900003200:4:56', 'name': '7'})"
+        ],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:51",
@@ -416,10 +367,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:52",
@@ -450,10 +406,52 @@
             "Heute von Gleis {'ifopt': 'de:11000:900003200:4:57', 'name': '8'} (statt Gleis {'ifopt': 'de:11000:900003200:1:50', 'name': '1'})"
         ],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
+    },
+    {
+        "zeit": "06:37",
+        "echte_zeit": "06:52",
+        "linie": "RE {'name': 'FEX'}",
+        "zug_nr": "RE 21827",
+        "fahrt_nr": "21827",
+        "kategorie": "RE",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003200:1:50', 'name': '1'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003200:1:50', 'name': '1'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-06&evaNumber=8011160&number=21827&time=2026-12-06T05:37:00.000Z",
+        "info": "+15",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:54",
@@ -482,10 +480,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "06:53",
@@ -514,10 +517,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:06",
@@ -546,10 +554,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:06",
@@ -578,10 +591,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:07",
@@ -610,10 +628,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:08",
@@ -642,10 +665,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": true,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:08",
@@ -674,10 +702,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:09",
@@ -706,10 +739,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:11",
@@ -738,10 +776,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:14",
@@ -770,10 +813,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:14",
@@ -802,10 +850,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:17",
@@ -834,10 +887,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:18",
@@ -866,10 +924,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:19",
@@ -898,10 +961,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:21",
@@ -930,10 +998,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:22",
@@ -962,10 +1035,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:22",
@@ -994,10 +1072,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:24",
@@ -1026,10 +1109,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:26",
@@ -1058,10 +1146,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:27",
@@ -1090,10 +1183,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:27",
@@ -1122,10 +1220,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:28",
@@ -1154,10 +1257,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:32",
@@ -1186,10 +1294,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:33",
@@ -1218,10 +1331,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:34",
@@ -1250,10 +1368,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:36",
@@ -1282,10 +1405,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:37",
@@ -1314,10 +1442,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:37",
@@ -1346,10 +1479,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:37",
@@ -1378,10 +1516,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:37",
@@ -1410,10 +1553,15 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:38",
@@ -1442,10 +1590,126 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
+    },
+    {
+        "zeit": "07:39",
+        "echte_zeit": "07:39",
+        "linie": "S {'name': 'S3'}",
+        "zug_nr": "S 3064",
+        "fahrt_nr": "3064",
+        "kategorie": "S",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003201:3:55', 'name': '16'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003201:3:55', 'name': '16'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
+    },
+    {
+        "zeit": "07:41",
+        "echte_zeit": "07:41",
+        "linie": "ICE 652",
+        "zug_nr": "ICE 652",
+        "fahrt_nr": "652",
+        "kategorie": "ICE",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003200:2:52', 'name': '3'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003200:2:52', 'name': '3'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=ICE&date=2026-12-06&evaNumber=8011160&number=652&time=2026-12-06T06:41:00.000Z",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
+    },
+    {
+        "zeit": "07:41",
+        "echte_zeit": "07:41",
+        "linie": "S {'name': 'S5'}",
+        "zug_nr": "S 5049",
+        "fahrt_nr": "5049",
+        "kategorie": "S",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003201:3:54', 'name': '15'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003201:3:54', 'name': '15'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
+        "echtzeit": false,
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     },
     {
         "zeit": "07:22",
@@ -1474,9 +1738,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 7/8)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 11/12)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:43"
+        "station_ticker": "🛗 Rolltreppe außer Betrieb (zu Gleis 3/4) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 7/8) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 11/12) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:46"
     }
 ]
