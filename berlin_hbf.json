@@ -1,101 +1,5 @@
 [
     {
-        "zeit": "00:41",
-        "echte_zeit": "00:41",
-        "linie": "S {'name': 'S5'}",
-        "zug_nr": "S 5151",
-        "fahrt_nr": "5151",
-        "kategorie": "S",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003201:3:54', 'name': '15'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003201:3:54', 'name': '15'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "",
-        "info": "pünktlich",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
-    },
-    {
-        "zeit": "00:43",
-        "echte_zeit": "00:43",
-        "linie": "OE {'name': 'RE1'}",
-        "zug_nr": "OE 73796",
-        "fahrt_nr": "73796",
-        "kategorie": "OE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003201:2:53', 'name': '14'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003201:2:53', 'name': '14'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-13&evaNumber=8011160&number=73796&time=2026-12-13T23:43:00.000Z",
-        "info": "pünktlich",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
-    },
-    {
-        "zeit": "00:43",
-        "echte_zeit": "00:43",
-        "linie": "OE {'name': 'RE1'}",
-        "zug_nr": "OE 73796",
-        "fahrt_nr": "73796",
-        "kategorie": "OE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003201:2:53', 'name': '14'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003201:2:53', 'name': '14'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-13&evaNumber=8011160&number=73796&time=2026-12-13T23:43:00.000Z",
-        "info": "pünktlich",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
-    },
-    {
         "zeit": "00:46",
         "echte_zeit": "00:46",
         "linie": "S {'name': 'S3'}",
@@ -122,10 +26,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:47",
@@ -154,10 +62,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:51",
@@ -186,10 +98,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:49",
@@ -218,10 +134,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:52",
@@ -250,10 +170,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:52",
@@ -282,14 +206,18 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:54",
-        "echte_zeit": "00:54",
+        "echte_zeit": "00:55",
         "linie": "S {'name': 'S5'}",
         "zug_nr": "S 5146",
         "fahrt_nr": "5146",
@@ -297,7 +225,13 @@
         "ziel": "Unbekannt",
         "ziel_geplant": "Unbekannt",
         "via": [],
-        "entfallende_halte": [],
+        "entfallende_halte": [
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
         "gleis": "{'ifopt': 'de:11000:900003201:3:55', 'name': '16'}",
         "gleis_geplant": "{'ifopt': 'de:11000:900003201:3:55', 'name': '16'}",
         "gleiswechsel": false,
@@ -310,18 +244,24 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "",
-        "info": "pünktlich",
-        "begruendung": "",
-        "meldungen": [],
+        "info": "FÄLLT AUS",
+        "begruendung": "Fahrt fällt heute aus",
+        "meldungen": [
+            "Fahrt fällt heute aus"
+        ],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "23:00",
-        "echte_zeit": "00:55",
+        "echte_zeit": "00:56",
         "linie": "ES 452",
         "zug_nr": "ES 452",
         "fahrt_nr": "452",
@@ -342,14 +282,18 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=ES&date=2026-12-13&evaNumber=8011160&number=452&time=2026-12-13T22:00:00.000Z",
-        "info": "+115",
+        "info": "+116",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:56",
@@ -378,10 +322,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:57",
@@ -410,10 +358,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:58",
@@ -442,10 +394,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "00:59",
@@ -474,10 +430,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:06",
@@ -506,42 +466,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
-    },
-    {
-        "zeit": "01:02",
-        "echte_zeit": "01:07",
-        "linie": "RE {'name': 'RE7'}",
-        "zug_nr": "RE 3742",
-        "fahrt_nr": "3742",
-        "kategorie": "RE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:11000:900003201:1:50', 'name': '11'}",
-        "gleis_geplant": "{'ifopt': 'de:11000:900003201:1:50', 'name': '11'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-14&evaNumber=8011160&number=3742&time=2026-12-14T00:02:00.000Z",
-        "info": "+5",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:07",
@@ -570,14 +502,54 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
+    },
+    {
+        "zeit": "01:02",
+        "echte_zeit": "01:08",
+        "linie": "RE {'name': 'RE7'}",
+        "zug_nr": "RE 3742",
+        "fahrt_nr": "3742",
+        "kategorie": "RE",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003201:1:50', 'name': '11'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003201:1:50', 'name': '11'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-14&evaNumber=8011160&number=3742&time=2026-12-14T00:02:00.000Z",
+        "info": "+6",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:09",
-        "echte_zeit": "01:11",
+        "echte_zeit": "01:12",
         "linie": "S {'name': 'S9'}",
         "zug_nr": "S 9152",
         "fahrt_nr": "9152",
@@ -598,14 +570,18 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "",
-        "info": "+2",
+        "info": "+3",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:12",
@@ -634,10 +610,50 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
+    },
+    {
+        "zeit": "01:14",
+        "echte_zeit": "01:14",
+        "linie": "S {'name': '5'}",
+        "zug_nr": "S 50148",
+        "fahrt_nr": "50148",
+        "kategorie": "S",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:11000:900003201:3:55', 'name': '16'}",
+        "gleis_geplant": "{'ifopt': 'de:11000:900003201:3:55', 'name': '16'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
+        "echtzeit": true,
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:14",
@@ -666,10 +682,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:15",
@@ -698,10 +718,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:18",
@@ -730,10 +754,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:27",
@@ -762,10 +790,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:29",
@@ -794,10 +826,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:43",
@@ -828,10 +864,14 @@
             "Heute von Gleis {'ifopt': 'de:11000:900003201:2:52', 'name': '13'} (statt Gleis {'ifopt': 'de:11000:900003201:2:53', 'name': '14'})"
         ],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:49",
@@ -860,10 +900,14 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": true,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     },
     {
         "zeit": "01:52",
@@ -892,9 +936,13 @@
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
-        "defekte_aufzuege": [],
+        "defekte_aufzuege": [
+            "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG)",
+            "🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14)",
+            "🛗 Rolltreppe außer Betrieb (zu Gleis 13/14)"
+        ],
         "echtzeit": false,
-        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "00:46"
+        "station_ticker": "🛗 Aufzug außer Betrieb (von Parkhaus C zu 1.UG) +++ 🛗 Aufzug außer Betrieb (Gleis 5/6 (C/D) - Gleis 13/14) +++ 🛗 Rolltreppe außer Betrieb (zu Gleis 13/14) +++ 🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "00:49"
     }
 ]
