@@ -1,7 +1,7 @@
 [
     {
         "zeit": "06:46",
-        "echte_zeit": "06:46",
+        "echte_zeit": "06:50",
         "linie": "OE {'name': 'RE1'}",
         "zug_nr": "OE 73716",
         "fahrt_nr": "73716",
@@ -10,9 +10,9 @@
         "ziel_geplant": "Unbekannt",
         "via": [],
         "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
+        "gleis": "{'ifopt': 'de:15003:8010226:2:03', 'name': '3'}",
         "gleis_geplant": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
-        "gleiswechsel": false,
+        "gleiswechsel": true,
         "sektoren": "",
         "zug_modell": "",
         "formation": "",
@@ -22,82 +22,20 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-15&evaNumber=8010226&number=73716&time=2026-12-15T05:46:00.000Z",
-        "info": "pünktlich",
-        "begruendung": "",
-        "meldungen": [],
+        "info": "+4",
+        "begruendung": "Heute von Gleis {'ifopt': 'de:15003:8010226:2:03', 'name': '3'} (statt Gleis {'ifopt': 'de:15003:8010226:2:04', 'name': '4'})",
+        "meldungen": [
+            "Heute von Gleis {'ifopt': 'de:15003:8010226:2:03', 'name': '3'} (statt Gleis {'ifopt': 'de:15003:8010226:2:04', 'name': '4'})"
+        ],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
-    },
-    {
-        "zeit": "06:45",
-        "echte_zeit": "06:48",
-        "linie": "RE {'name': 'RE20'}",
-        "zug_nr": "RE 16926",
-        "fahrt_nr": "16926",
-        "kategorie": "RE",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
-        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-15&evaNumber=8010226&number=16926&time=2026-12-15T05:45:00.000Z",
-        "info": "+3",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
-    },
-    {
-        "zeit": "06:33",
-        "echte_zeit": "06:52",
-        "linie": "RB {'name': 'RB36'}",
-        "zug_nr": "RB 73956",
-        "fahrt_nr": "73956",
-        "kategorie": "RB",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
-        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RB&date=2026-12-15&evaNumber=8010226&number=73956&time=2026-12-15T05:33:00.000Z",
-        "info": "+19",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "06:51",
-        "echte_zeit": "06:53",
+        "echte_zeit": "06:54",
         "linie": "RE {'name': 'RE13'}",
         "zug_nr": "RE 16104",
         "fahrt_nr": "16104",
@@ -118,28 +56,28 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-15&evaNumber=8010226&number=16104&time=2026-12-15T05:51:00.000Z",
-        "info": "+2",
+        "info": "+3",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
-        "zeit": "06:42",
-        "echte_zeit": "06:58",
-        "linie": "S {'name': 'S1'}",
-        "zug_nr": "S 39007",
-        "fahrt_nr": "39007",
-        "kategorie": "S",
+        "zeit": "06:45",
+        "echte_zeit": "06:54",
+        "linie": "RE {'name': 'RE20'}",
+        "zug_nr": "RE 16926",
+        "fahrt_nr": "16926",
+        "kategorie": "RE",
         "ziel": "Unbekannt",
         "ziel_geplant": "Unbekannt",
         "via": [],
         "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
-        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleis": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
         "gleiswechsel": false,
         "sektoren": "",
         "zug_modell": "",
@@ -149,19 +87,51 @@
         "wagenreihung_text": "Keine Wagenreihung verfügbar",
         "reihung_quelle": "keine",
         "reihung_richtung": "",
-        "reihung_url": "",
-        "info": "+16",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-15&evaNumber=8010226&number=16926&time=2026-12-15T05:45:00.000Z",
+        "info": "+9",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
+    },
+    {
+        "zeit": "06:33",
+        "echte_zeit": "06:54",
+        "linie": "RB {'name': 'RB36'}",
+        "zug_nr": "RB 73956",
+        "fahrt_nr": "73956",
+        "kategorie": "RB",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:01', 'name': '1'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RB&date=2026-12-15&evaNumber=8010226&number=73956&time=2026-12-15T05:33:00.000Z",
+        "info": "+21",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [],
+        "echtzeit": true,
+        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:49"
     },
     {
         "zeit": "06:53",
-        "echte_zeit": "06:59",
+        "echte_zeit": "06:56",
         "linie": "RE {'name': 'RE6'}",
         "zug_nr": "RE 73901",
         "fahrt_nr": "73901",
@@ -182,14 +152,46 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-15&evaNumber=8010226&number=73901&time=2026-12-15T05:53:00.000Z",
-        "info": "+6",
+        "info": "+3",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
+    },
+    {
+        "zeit": "06:42",
+        "echte_zeit": "07:00",
+        "linie": "S {'name': 'S1'}",
+        "zug_nr": "S 39007",
+        "fahrt_nr": "39007",
+        "kategorie": "S",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "",
+        "info": "+18",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [],
+        "echtzeit": true,
+        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:49"
     },
     {
         "zeit": "07:06",
@@ -221,7 +223,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:09",
@@ -253,7 +255,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:12",
@@ -285,21 +287,21 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
-        "zeit": "07:11",
-        "echte_zeit": "07:15",
-        "linie": "RE {'name': 'RE20'}",
-        "zug_nr": "RE 16923",
-        "fahrt_nr": "16923",
-        "kategorie": "RE",
+        "zeit": "07:14",
+        "echte_zeit": "07:16",
+        "linie": "RB {'name': 'RB40'}",
+        "zug_nr": "RB 16406",
+        "fahrt_nr": "16406",
+        "kategorie": "RB",
         "ziel": "Unbekannt",
         "ziel_geplant": "Unbekannt",
         "via": [],
         "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
-        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleis": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
         "gleiswechsel": false,
         "sektoren": "",
         "zug_modell": "",
@@ -309,15 +311,15 @@
         "wagenreihung_text": "Keine Wagenreihung verfügbar",
         "reihung_quelle": "keine",
         "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-15&evaNumber=8010226&number=16923&time=2026-12-15T06:11:00.000Z",
-        "info": "+4",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RB&date=2026-12-15&evaNumber=8010226&number=16406&time=2026-12-15T06:14:00.000Z",
+        "info": "+2",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:16",
@@ -349,7 +351,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:17",
@@ -381,21 +383,21 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
-        "zeit": "07:14",
-        "echte_zeit": "07:17",
-        "linie": "RB {'name': 'RB40'}",
-        "zug_nr": "RB 16406",
-        "fahrt_nr": "16406",
-        "kategorie": "RB",
+        "zeit": "07:11",
+        "echte_zeit": "07:19",
+        "linie": "RE {'name': 'RE20'}",
+        "zug_nr": "RE 16923",
+        "fahrt_nr": "16923",
+        "kategorie": "RE",
         "ziel": "Unbekannt",
         "ziel_geplant": "Unbekannt",
         "via": [],
         "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
-        "gleis_geplant": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
+        "gleis": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
         "gleiswechsel": false,
         "sektoren": "",
         "zug_modell": "",
@@ -405,15 +407,15 @@
         "wagenreihung_text": "Keine Wagenreihung verfügbar",
         "reihung_quelle": "keine",
         "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RB&date=2026-12-15&evaNumber=8010226&number=16406&time=2026-12-15T06:14:00.000Z",
-        "info": "+3",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RE&date=2026-12-15&evaNumber=8010226&number=16923&time=2026-12-15T06:11:00.000Z",
+        "info": "+8",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:19",
@@ -445,7 +447,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:25",
@@ -477,7 +479,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:25",
@@ -509,7 +511,7 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:34",
@@ -541,39 +543,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
-    },
-    {
-        "zeit": "07:35",
-        "echte_zeit": "07:42",
-        "linie": "RB {'name': 'RB40'}",
-        "zug_nr": "RB 16409",
-        "fahrt_nr": "16409",
-        "kategorie": "RB",
-        "ziel": "Unbekannt",
-        "ziel_geplant": "Unbekannt",
-        "via": [],
-        "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:15003:8010226:2:03', 'name': '3'}",
-        "gleis_geplant": "{'ifopt': 'de:15003:8010226:2:03', 'name': '3'}",
-        "gleiswechsel": false,
-        "sektoren": "",
-        "zug_modell": "",
-        "formation": "",
-        "zugteile": [],
-        "wagenreihung": [],
-        "wagenreihung_text": "Keine Wagenreihung verfügbar",
-        "reihung_quelle": "keine",
-        "reihung_richtung": "",
-        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RB&date=2026-12-15&evaNumber=8010226&number=16409&time=2026-12-15T06:35:00.000Z",
-        "info": "+7",
-        "begruendung": "",
-        "meldungen": [],
-        "bauarbeiten": false,
-        "defekte_aufzuege": [],
-        "echtzeit": true,
-        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:42",
@@ -605,7 +575,39 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
+    },
+    {
+        "zeit": "07:35",
+        "echte_zeit": "07:42",
+        "linie": "RB {'name': 'RB40'}",
+        "zug_nr": "RB 16409",
+        "fahrt_nr": "16409",
+        "kategorie": "RB",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:15003:8010226:2:03', 'name': '3'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:2:03', 'name': '3'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=RB&date=2026-12-15&evaNumber=8010226&number=16409&time=2026-12-15T06:35:00.000Z",
+        "info": "+7",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [],
+        "echtzeit": true,
+        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:49"
     },
     {
         "zeit": "07:45",
@@ -644,7 +646,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:46",
@@ -676,7 +678,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "07:50",
@@ -708,7 +710,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:09",
@@ -740,7 +742,7 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:12",
@@ -772,7 +774,7 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:11",
@@ -804,7 +806,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:16",
@@ -836,7 +838,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:22",
@@ -868,7 +870,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:26",
@@ -900,7 +902,7 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:32",
@@ -932,7 +934,7 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
     },
     {
         "zeit": "08:35",
@@ -962,8 +964,72 @@
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
-        "echtzeit": false,
+        "echtzeit": true,
         "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "06:46"
+        "update": "06:49"
+    },
+    {
+        "zeit": "08:42",
+        "echte_zeit": "08:42",
+        "linie": "OE {'name': 'RE1'}",
+        "zug_nr": "OE 73720",
+        "fahrt_nr": "73720",
+        "kategorie": "OE",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:2:04', 'name': '4'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-15&evaNumber=8010226&number=73720&time=2026-12-15T07:42:00.000Z",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [],
+        "echtzeit": true,
+        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:49"
+    },
+    {
+        "zeit": "08:42",
+        "echte_zeit": "08:42",
+        "linie": "S {'name': 'S1'}",
+        "zug_nr": "S 39011",
+        "fahrt_nr": "39011",
+        "kategorie": "S",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleis_geplant": "{'ifopt': 'de:15003:8010226:1:02', 'name': '2'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [],
+        "echtzeit": true,
+        "station_ticker": "🚭 Hinweis: Bitte beachten Sie das Rauchverbot auf dem gesamten Bahnhof sowie die Regelungen zum Alkoholverbot in den Zügen. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "06:49"
     }
 ]
