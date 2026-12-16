@@ -1,17 +1,17 @@
 [
     {
-        "zeit": "20:10",
-        "echte_zeit": "20:10",
-        "linie": "S {'name': 'S1'}",
-        "zug_nr": "S 39037",
-        "fahrt_nr": "39037",
-        "kategorie": "S",
+        "zeit": "20:05",
+        "echte_zeit": "20:15",
+        "linie": "OE {'name': 'RE8'}",
+        "zug_nr": "OE 62032",
+        "fahrt_nr": "62032",
+        "kategorie": "OE",
         "ziel": "Unbekannt",
         "ziel_geplant": "Unbekannt",
         "via": [],
         "entfallende_halte": [],
-        "gleis": "{'ifopt': 'de:12070:900216026:1:50', 'name': '1 A-C'}",
-        "gleis_geplant": "{'ifopt': 'de:12070:900216026:1:50', 'name': '1 A-C'}",
+        "gleis": "{'ifopt': 'de:12070:900216026:2:51', 'name': '2'}",
+        "gleis_geplant": "{'ifopt': 'de:12070:900216026:2:51', 'name': '2'}",
         "gleiswechsel": false,
         "sektoren": "",
         "zug_modell": "",
@@ -21,19 +21,19 @@
         "wagenreihung_text": "Keine Wagenreihung verfügbar",
         "reihung_quelle": "keine",
         "reihung_richtung": "",
-        "reihung_url": "",
-        "info": "pünktlich",
+        "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-16&evaNumber=8010382&number=62032&time=2026-12-16T19:05:00.000Z",
+        "info": "+10",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "20:11",
-        "echte_zeit": "20:21",
+        "echte_zeit": "20:22",
         "linie": "OE {'name': 'RE8'}",
         "zug_nr": "OE 62029",
         "fahrt_nr": "62029",
@@ -45,9 +45,9 @@
             "",
             ""
         ],
-        "gleis": "{'ifopt': 'de:12070:900216026:3:54', 'name': '5 A-C'}",
+        "gleis": "{'ifopt': 'de:12070:900216026:3:53', 'name': '4'}",
         "gleis_geplant": "{'ifopt': 'de:12070:900216026:3:54', 'name': '5 A-C'}",
-        "gleiswechsel": false,
+        "gleiswechsel": true,
         "sektoren": "",
         "zug_modell": "",
         "formation": "",
@@ -57,16 +57,17 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-16&evaNumber=8010382&number=62029&time=2026-12-16T19:11:00.000Z",
-        "info": "+10",
-        "begruendung": "Halt entfällt in: , ",
+        "info": "+11",
+        "begruendung": "Heute von Gleis {'ifopt': 'de:12070:900216026:3:53', 'name': '4'} (statt Gleis {'ifopt': 'de:12070:900216026:3:54', 'name': '5 A-C'}) +++ Halt entfällt in: , ",
         "meldungen": [
+            "Heute von Gleis {'ifopt': 'de:12070:900216026:3:53', 'name': '4'} (statt Gleis {'ifopt': 'de:12070:900216026:3:54', 'name': '5 A-C'})",
             "Halt entfällt in: , "
         ],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "21:00",
@@ -98,7 +99,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "21:05",
@@ -130,11 +131,11 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "21:05",
-        "echte_zeit": "21:10",
+        "echte_zeit": "21:07",
         "linie": "OE {'name': 'RE8'}",
         "zug_nr": "OE 62034",
         "fahrt_nr": "62034",
@@ -155,14 +156,14 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=OE&date=2026-12-16&evaNumber=8010382&number=62034&time=2026-12-16T20:05:00.000Z",
-        "info": "+5",
+        "info": "+2",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "21:10",
@@ -194,11 +195,11 @@
         "defekte_aufzuege": [],
         "echtzeit": false,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "21:01",
-        "echte_zeit": "21:12",
+        "echte_zeit": "21:14",
         "linie": "ICE 1590",
         "zug_nr": "ICE 1590",
         "fahrt_nr": "1590",
@@ -219,14 +220,14 @@
         "reihung_quelle": "keine",
         "reihung_richtung": "",
         "reihung_url": "https://www.bahn.de/web/api/reisebegleitung/wagenreihung/vehicle-sequence?administrationId=80&category=ICE&date=2026-12-16&evaNumber=8010382&number=1590&time=2026-12-16T20:01:00.000Z",
-        "info": "+11",
+        "info": "+13",
         "begruendung": "",
         "meldungen": [],
         "bauarbeiten": false,
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "22:00",
@@ -258,7 +259,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "22:05",
@@ -290,7 +291,7 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
     },
     {
         "zeit": "22:07",
@@ -322,6 +323,38 @@
         "defekte_aufzuege": [],
         "echtzeit": true,
         "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
-        "update": "20:14"
+        "update": "20:18"
+    },
+    {
+        "zeit": "22:10",
+        "echte_zeit": "22:10",
+        "linie": "S {'name': 'S1'}",
+        "zug_nr": "S 39041",
+        "fahrt_nr": "39041",
+        "kategorie": "S",
+        "ziel": "Unbekannt",
+        "ziel_geplant": "Unbekannt",
+        "via": [],
+        "entfallende_halte": [],
+        "gleis": "{'ifopt': 'de:12070:900216026:1:50', 'name': '1 A-C'}",
+        "gleis_geplant": "{'ifopt': 'de:12070:900216026:1:50', 'name': '1 A-C'}",
+        "gleiswechsel": false,
+        "sektoren": "",
+        "zug_modell": "",
+        "formation": "",
+        "zugteile": [],
+        "wagenreihung": [],
+        "wagenreihung_text": "Keine Wagenreihung verfügbar",
+        "reihung_quelle": "keine",
+        "reihung_richtung": "",
+        "reihung_url": "",
+        "info": "pünktlich",
+        "begruendung": "",
+        "meldungen": [],
+        "bauarbeiten": false,
+        "defekte_aufzuege": [],
+        "echtzeit": false,
+        "station_ticker": "🚭🍺 Hinweis der Deutschen Bahn: Im gesamten Bahnhofsbereich gilt das Hausrecht der DB InfraGO AG. Der Konsum von Alkohol außerhalb der Gastronomie sowie das Rauchen außerhalb gekennzeichneter Bereiche sind untersagt. +++ 🧳 Sicherheitshinweis: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt und achten Sie auf Ihre Wertgegenstände.",
+        "update": "20:18"
     }
 ]
